@@ -27,7 +27,8 @@ Using Economy SVD ($A = U \Sigma V^\top$), a $1440 \times 960$ grayscale image (
 │   ├── task3_psnr_curve.png
 │   ├── task3_kaiser_noisy.png
 │   └── task3_kaiser_denoised.png
-├── src/                             
+├── src/
+|    ├── mml.ipynb                             
 ├── .gitignore
 └── README.md
 ```
