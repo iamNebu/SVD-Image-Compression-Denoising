@@ -27,7 +27,7 @@ Using Economy SVD ($A = U \Sigma V^\top$), a $1440 \times 960$ grayscale image (
 │   ├── task3_psnr_curve.png
 │   ├── task3_kaiser_noisy.png
 │   └── task3_kaiser_denoised.png
-├── src/                             # Experiment scripts (update path as needed)
+├── src/                             
 ├── .gitignore
 └── README.md
 ```
@@ -37,12 +37,12 @@ Using Economy SVD ($A = U \Sigma V^\top$), a $1440 \times 960$ grayscale image (
 - Python 3.8+
 - `numpy`
 - `matplotlib`
-- `Pillow` / `opencv-python` (for image I/O)
+- `opencv-python` 
 
 Install dependencies via:
 
 ```bash
-pip install numpy matplotlib pillow
+pip install numpy matplotlib cv2
 ```
 
 ## Usage
